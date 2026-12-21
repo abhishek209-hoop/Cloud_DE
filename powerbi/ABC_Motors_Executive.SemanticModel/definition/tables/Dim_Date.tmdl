@@ -1,0 +1,60 @@
+table Dim_Date
+	dataCategory: Time
+
+	column date_key
+		dataType: int64
+		isKey
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column full_date
+		dataType: dateTime
+		isKey: false
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: full_date
+
+	column day
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: day
+
+	column month
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: month
+
+	column quarter
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: quarter
+
+	column year
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: year
+
+	column week
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: week
+
+	column YearMonth = FORMAT(Dim_Date[full_date], "yyyy-MM")
+		dataType: string
+		summarizeBy: none
+
+	partition Dim_Date = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("c:\Users\ABHISHEK\OneDrive\Desktop\AWS_demo\powerbi\data\dimensions\dim_date\Dim_Date.csv"),[Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(PromotedHeaders,{{"date_key", Int64.Type}, {"full_date", type date}, {"day", Int64.Type}, {"month", Int64.Type}, {"quarter", Int64.Type}, {"year", Int64.Type}, {"week", Int64.Type}})
+				in
+				    Typed

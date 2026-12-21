@@ -1,0 +1,70 @@
+table Fact_Production
+
+	column date_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column vehicle_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: vehicle_key
+
+	column plant_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: plant_key
+
+	column defect_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: defect_key
+
+	column production_order_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: production_order_id
+
+	column units_produced
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: units_produced
+
+	column actual_hours
+		dataType: double
+		formatString: #,0.00
+		summarizeBy: sum
+		sourceColumn: actual_hours
+
+	column rework_hours
+		dataType: double
+		formatString: #,0.00
+		summarizeBy: sum
+		sourceColumn: rework_hours
+
+	column defect_count
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: defect_count
+
+	column first_pass_flag
+		dataType: int64
+		formatString: 0
+		summarizeBy: sum
+		sourceColumn: first_pass_flag
+
+	partition Fact_Production = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("c:\Users\ABHISHEK\OneDrive\Desktop\AWS_demo\powerbi\data\facts\fact_production\Fact_Production.csv"),[Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(PromotedHeaders,{{"date_key", Int64.Type}, {"vehicle_key", Int64.Type}, {"plant_key", Int64.Type}, {"defect_key", Int64.Type}, {"production_order_id", type text}, {"units_produced", Int64.Type}, {"actual_hours", type number}, {"rework_hours", type number}, {"defect_count", Int64.Type}, {"first_pass_flag", Int64.Type}})
+				in
+				    Typed

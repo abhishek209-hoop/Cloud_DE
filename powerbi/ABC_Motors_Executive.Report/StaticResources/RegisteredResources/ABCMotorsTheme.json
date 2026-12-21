@@ -1,0 +1,43 @@
+{
+  "name": "ABCMotorsExecutive",
+  "dataColors": [
+    "#0F4C81",
+    "#00897B",
+    "#F59E0B",
+    "#6366F1",
+    "#E11D48",
+    "#0EA5E9",
+    "#10B981",
+    "#8B5CF6"
+  ],
+  "background": "#F4F6F9",
+  "foreground": "#111827",
+  "tableAccent": "#0F4C81",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 8
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#0F172A" } },
+            "position": "Outer",
+            "preset": "BottomRight"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,484 @@
+{
+  "config": "{\"version\":\"5.59\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":\"5.59\",\"type\":2},\"customTheme\":{\"name\":\"ABCMotorsTheme.json\",\"version\":\"5.59\",\"type\":1}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "ABCMotorsTheme.json",
+            "path": "ABCMotorsTheme.json",
+            "type": 201
+          }
+        ],
+        "name": "RegisteredResources",
+        "type": 1
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Executive Overview",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720,
+      "name": "ReportSectionExec",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 12,
+          "z": 1,
+          "width": 820,
+          "height": 62,
+          "config": "{\"name\":\"99bbacca147e4bb6b881\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":12,\"z\":1,\"width\":820,\"height\":62}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"ABC Motors | Executive Performance Dashboard\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"18pt\",\"color\":\"#0F4C81\"}}]},{\"textRuns\":[{\"value\":\"Production, Manufacturing Quality, Sales Realization & Lead-Time Analytics (Day 1-3 Reconciled)\",\"textStyle\":{\"fontSize\":\"10pt\",\"color\":\"#475569\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 852,
+          "y": 12,
+          "z": 2,
+          "width": 200,
+          "height": 62,
+          "config": "{\"name\":\"fa57b65410e4492faf06\",\"layouts\":[{\"id\":0,\"position\":{\"x\":852,\"y\":12,\"z\":2,\"width\":200,\"height\":62}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Dim_Plant.plant_name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"Dim_Plant\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"plant_name\"},\"Name\":\"Dim_Plant.plant_name\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Plant'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1064,
+          "y": 12,
+          "z": 3,
+          "width": 200,
+          "height": 62,
+          "config": "{\"name\":\"3aa4726fdca94585809b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1064,\"y\":12,\"z\":3,\"width\":200,\"height\":62}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Dim_Dealer.region\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"Dim_Dealer\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"region\"},\"Name\":\"Dim_Dealer.region\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Sales Region'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 86,
+          "z": 4,
+          "width": 200,
+          "height": 96,
+          "config": "{\"name\":\"6cad3d80c46b45ffb59e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":86,\"z\":4,\"width\":200,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Production Volume\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Production Volume\"},\"Name\":\"_KPI_Measures.Production Volume\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Production Volume'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 226,
+          "y": 86,
+          "z": 5,
+          "width": 200,
+          "height": 96,
+          "config": "{\"name\":\"91dc603af1044fb5b6f5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":226,\"y\":86,\"z\":5,\"width\":200,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Total Vehicles Sold\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Vehicles Sold\"},\"Name\":\"_KPI_Measures.Total Vehicles Sold\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Vehicles Sold'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 436,
+          "y": 86,
+          "z": 6,
+          "width": 210,
+          "height": 96,
+          "config": "{\"name\":\"c0468819b0a04b3e87e9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":436,\"y\":86,\"z\":6,\"width\":210,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Net Revenue\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Net Revenue\"},\"Name\":\"_KPI_Measures.Net Revenue\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Net Revenue (INR)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 656,
+          "y": 86,
+          "z": 7,
+          "width": 200,
+          "height": 96,
+          "config": "{\"name\":\"53fc9255e82c4b5198cd\",\"layouts\":[{\"id\":0,\"position\":{\"x\":656,\"y\":86,\"z\":7,\"width\":200,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.First-Pass Yield %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"First-Pass Yield %\"},\"Name\":\"_KPI_Measures.First-Pass Yield %\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'First-Pass Yield'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 866,
+          "y": 86,
+          "z": 8,
+          "width": 200,
+          "height": 96,
+          "config": "{\"name\":\"dad72a7bec364ee5978c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":866,\"y\":86,\"z\":8,\"width\":200,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Discount Rate %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Discount Rate %\"},\"Name\":\"_KPI_Measures.Discount Rate %\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Discount Rate'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1076,
+          "y": 86,
+          "z": 9,
+          "width": 188,
+          "height": 96,
+          "config": "{\"name\":\"7c82402309ec4ebf8b13\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1076,\"y\":86,\"z\":9,\"width\":188,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Avg Lead Time (Days)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg Lead Time (Days)\"},\"Name\":\"_KPI_Measures.Avg Lead Time (Days)\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Avg Lead Time (d)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 196,
+          "z": 10,
+          "width": 405,
+          "height": 250,
+          "config": "{\"name\":\"8e0825f8baf94d03a166\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":196,\"z\":10,\"width\":405,\"height\":250}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Dim_Vehicle.model_name\",\"active\":true}],\"Y\":[{\"queryRef\":\"_KPI_Measures.Net Revenue\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Vehicle\",\"Type\":0},{\"Name\":\"v\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"model_name\"},\"Name\":\"Dim_Vehicle.model_name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Net Revenue\"},\"Name\":\"_KPI_Measures.Net Revenue\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Net Revenue by Model'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 436,
+          "y": 196,
+          "z": 11,
+          "width": 405,
+          "height": 250,
+          "config": "{\"name\":\"7cba136e40114f1f942d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":436,\"y\":196,\"z\":11,\"width\":405,\"height\":250}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Dim_Plant.plant_name\",\"active\":true}],\"Y\":[{\"queryRef\":\"_KPI_Measures.First-Pass Yield %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Plant\",\"Type\":0},{\"Name\":\"v\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"plant_name\"},\"Name\":\"Dim_Plant.plant_name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"First-Pass Yield %\"},\"Name\":\"_KPI_Measures.First-Pass Yield %\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'First-Pass Yield % by Plant'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 856,
+          "y": 196,
+          "z": 12,
+          "width": 408,
+          "height": 250,
+          "config": "{\"name\":\"863be6b7c6d84ebfabe0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":856,\"y\":196,\"z\":12,\"width\":408,\"height\":250}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Dim_Dealer.region\",\"active\":true}],\"Y\":[{\"queryRef\":\"_KPI_Measures.Net Revenue\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Dealer\",\"Type\":0},{\"Name\":\"v\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"region\"},\"Name\":\"Dim_Dealer.region\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Net Revenue\"},\"Name\":\"_KPI_Measures.Net Revenue\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Net Revenue Share by Region'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 460,
+          "z": 13,
+          "width": 616,
+          "height": 244,
+          "config": "{\"name\":\"2d5b939fe2764df89cfa\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":460,\"z\":13,\"width\":616,\"height\":244}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Dim_Date.full_date\",\"active\":true}],\"Y\":[{\"queryRef\":\"_KPI_Measures.Production Volume\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Date\",\"Type\":0},{\"Name\":\"v\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"full_date\"},\"Name\":\"Dim_Date.full_date\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Production Volume\"},\"Name\":\"_KPI_Measures.Production Volume\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Daily Production Volume'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 648,
+          "y": 460,
+          "z": 14,
+          "width": 616,
+          "height": 244,
+          "config": "{\"name\":\"717d0dab74ec480a8946\",\"layouts\":[{\"id\":0,\"position\":{\"x\":648,\"y\":460,\"z\":14,\"width\":616,\"height\":244}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Dim_Date.full_date\",\"active\":true}],\"Y\":[{\"queryRef\":\"_KPI_Measures.Net Revenue\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Date\",\"Type\":0},{\"Name\":\"v\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"full_date\"},\"Name\":\"Dim_Date.full_date\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Net Revenue\"},\"Name\":\"_KPI_Measures.Net Revenue\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Daily Net Sales Revenue'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "width": 1280
+    },
+    {
+      "config": "{}",
+      "displayName": "Manufacturing & Quality",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720,
+      "name": "ReportSectionMfg",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 12,
+          "z": 1,
+          "width": 820,
+          "height": 62,
+          "config": "{\"name\":\"89769e8fee764159adf5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":12,\"z\":1,\"width\":820,\"height\":62}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Manufacturing Efficiency & Quality Analysis\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"18pt\",\"color\":\"#0F4C81\"}}]},{\"textRuns\":[{\"value\":\"Plant capacity, cycle hours, first-pass yield, defects per 100 vehicles, and rework hours\",\"textStyle\":{\"fontSize\":\"10pt\",\"color\":\"#475569\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 852,
+          "y": 12,
+          "z": 2,
+          "width": 200,
+          "height": 62,
+          "config": "{\"name\":\"f3770ec5b72e4582bf29\",\"layouts\":[{\"id\":0,\"position\":{\"x\":852,\"y\":12,\"z\":2,\"width\":200,\"height\":62}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Dim_Plant.plant_name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"Dim_Plant\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"plant_name\"},\"Name\":\"Dim_Plant.plant_name\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Plant'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1064,
+          "y": 12,
+          "z": 3,
+          "width": 200,
+          "height": 62,
+          "config": "{\"name\":\"f710576bbeea4620959c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1064,\"y\":12,\"z\":3,\"width\":200,\"height\":62}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Dim_Defect.defect_code\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"Dim_Defect\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"defect_code\"},\"Name\":\"Dim_Defect.defect_code\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Defect Code'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 86,
+          "z": 4,
+          "width": 240,
+          "height": 96,
+          "config": "{\"name\":\"f2af6ebc8a7146e48426\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":86,\"z\":4,\"width\":240,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Production Volume\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Production Volume\"},\"Name\":\"_KPI_Measures.Production Volume\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Production Volume'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 268,
+          "y": 86,
+          "z": 5,
+          "width": 240,
+          "height": 96,
+          "config": "{\"name\":\"63d9954abeb64580ab80\",\"layouts\":[{\"id\":0,\"position\":{\"x\":268,\"y\":86,\"z\":5,\"width\":240,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Avg Manufacturing Hours\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg Manufacturing Hours\"},\"Name\":\"_KPI_Measures.Avg Manufacturing Hours\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Avg Mfg Hours'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 520,
+          "y": 86,
+          "z": 6,
+          "width": 240,
+          "height": 96,
+          "config": "{\"name\":\"0661f5a779a0450dbd2c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":520,\"y\":86,\"z\":6,\"width\":240,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.First-Pass Yield %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"First-Pass Yield %\"},\"Name\":\"_KPI_Measures.First-Pass Yield %\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'First-Pass Yield %'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 772,
+          "y": 86,
+          "z": 7,
+          "width": 240,
+          "height": 96,
+          "config": "{\"name\":\"17302519057644e4a470\",\"layouts\":[{\"id\":0,\"position\":{\"x\":772,\"y\":86,\"z\":7,\"width\":240,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Defects per 100 Vehicles\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Defects per 100 Vehicles\"},\"Name\":\"_KPI_Measures.Defects per 100 Vehicles\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Defects / 100 Vehicles'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1024,
+          "y": 86,
+          "z": 8,
+          "width": 240,
+          "height": 96,
+          "config": "{\"name\":\"8c06ef7001234943a513\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1024,\"y\":86,\"z\":8,\"width\":240,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Rework Hours per Vehicle\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Rework Hours per Vehicle\"},\"Name\":\"_KPI_Measures.Rework Hours per Vehicle\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Rework Hrs / Vehicle'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 196,
+          "z": 9,
+          "width": 410,
+          "height": 240,
+          "config": "{\"name\":\"0baa4953353749dc8c9c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":196,\"z\":9,\"width\":410,\"height\":240}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Dim_Plant.plant_name\",\"active\":true}],\"Y\":[{\"queryRef\":\"_KPI_Measures.Avg Manufacturing Hours\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Plant\",\"Type\":0},{\"Name\":\"v\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"plant_name\"},\"Name\":\"Dim_Plant.plant_name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Avg Manufacturing Hours\"},\"Name\":\"_KPI_Measures.Avg Manufacturing Hours\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Avg Mfg Hours by Plant'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 438,
+          "y": 196,
+          "z": 10,
+          "width": 410,
+          "height": 240,
+          "config": "{\"name\":\"903dea60aad54af19e9a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":438,\"y\":196,\"z\":10,\"width\":410,\"height\":240}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Dim_Vehicle.model_name\",\"active\":true}],\"Y\":[{\"queryRef\":\"_KPI_Measures.Defects per 100 Vehicles\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Vehicle\",\"Type\":0},{\"Name\":\"v\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"model_name\"},\"Name\":\"Dim_Vehicle.model_name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Defects per 100 Vehicles\"},\"Name\":\"_KPI_Measures.Defects per 100 Vehicles\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Defects per 100 Vehicles by Model'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 860,
+          "y": 196,
+          "z": 11,
+          "width": 404,
+          "height": 240,
+          "config": "{\"name\":\"acb12b8b1df34423bb59\",\"layouts\":[{\"id\":0,\"position\":{\"x\":860,\"y\":196,\"z\":11,\"width\":404,\"height\":240}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Dim_Defect.defect_description\",\"active\":true}],\"Y\":[{\"queryRef\":\"_KPI_Measures.Completed Orders\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Defect\",\"Type\":0},{\"Name\":\"v\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"defect_description\"},\"Name\":\"Dim_Defect.defect_description\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Completed Orders\"},\"Name\":\"_KPI_Measures.Completed Orders\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Orders by Defect Classification'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 450,
+          "z": 12,
+          "width": 1248,
+          "height": 254,
+          "config": "{\"name\":\"75b35b82808448ae811d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":450,\"z\":12,\"width\":1248,\"height\":254}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Fact_Production.production_order_id\"},{\"queryRef\":\"Dim_Date.full_date\"},{\"queryRef\":\"Dim_Plant.plant_name\"},{\"queryRef\":\"Dim_Vehicle.model_name\"},{\"queryRef\":\"Dim_Defect.defect_code\"},{\"queryRef\":\"Fact_Production.units_produced\"},{\"queryRef\":\"Fact_Production.actual_hours\"},{\"queryRef\":\"Fact_Production.rework_hours\"},{\"queryRef\":\"Fact_Production.defect_count\"},{\"queryRef\":\"Fact_Production.first_pass_flag\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Fact_Production\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"Dim_Date\",\"Type\":0},{\"Name\":\"t2\",\"Entity\":\"Dim_Plant\",\"Type\":0},{\"Name\":\"t3\",\"Entity\":\"Dim_Vehicle\",\"Type\":0},{\"Name\":\"t4\",\"Entity\":\"Dim_Defect\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"production_order_id\"},\"Name\":\"Fact_Production.production_order_id\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"full_date\"},\"Name\":\"Dim_Date.full_date\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t2\"}},\"Property\":\"plant_name\"},\"Name\":\"Dim_Plant.plant_name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t3\"}},\"Property\":\"model_name\"},\"Name\":\"Dim_Vehicle.model_name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t4\"}},\"Property\":\"defect_code\"},\"Name\":\"Dim_Defect.defect_code\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"units_produced\"},\"Name\":\"Fact_Production.units_produced\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"actual_hours\"},\"Name\":\"Fact_Production.actual_hours\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"rework_hours\"},\"Name\":\"Fact_Production.rework_hours\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"defect_count\"},\"Name\":\"Fact_Production.defect_count\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"first_pass_flag\"},\"Name\":\"Fact_Production.first_pass_flag\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Production Orders & Quality Detail'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "width": 1280
+    },
+    {
+      "config": "{}",
+      "displayName": "Sales & Distribution",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720,
+      "name": "ReportSectionSales",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 12,
+          "z": 1,
+          "width": 820,
+          "height": 62,
+          "config": "{\"name\":\"c5c7e7eba3324f3ebf9f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":12,\"z\":1,\"width\":820,\"height\":62}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Sales & Dealership Performance\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"18pt\",\"color\":\"#0F4C81\"}}]},{\"textRuns\":[{\"value\":\"Net revenue, average selling price, discount realization, and regional dealer mix\",\"textStyle\":{\"fontSize\":\"10pt\",\"color\":\"#475569\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 852,
+          "y": 12,
+          "z": 2,
+          "width": 200,
+          "height": 62,
+          "config": "{\"name\":\"43e9d9a6a1674a4bb1c2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":852,\"y\":12,\"z\":2,\"width\":200,\"height\":62}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Dim_Dealer.region\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"Dim_Dealer\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"region\"},\"Name\":\"Dim_Dealer.region\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Region'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1064,
+          "y": 12,
+          "z": 3,
+          "width": 200,
+          "height": 62,
+          "config": "{\"name\":\"40d15e7528e24bcbb86f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1064,\"y\":12,\"z\":3,\"width\":200,\"height\":62}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Dim_Vehicle.model_name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"Dim_Vehicle\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"model_name\"},\"Name\":\"Dim_Vehicle.model_name\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Model'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 86,
+          "z": 4,
+          "width": 240,
+          "height": 96,
+          "config": "{\"name\":\"669ed7a179874182aeaa\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":86,\"z\":4,\"width\":240,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Total Vehicles Sold\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Vehicles Sold\"},\"Name\":\"_KPI_Measures.Total Vehicles Sold\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Vehicles Sold'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 268,
+          "y": 86,
+          "z": 5,
+          "width": 240,
+          "height": 96,
+          "config": "{\"name\":\"55196ac9a15244de8308\",\"layouts\":[{\"id\":0,\"position\":{\"x\":268,\"y\":86,\"z\":5,\"width\":240,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Gross Sales\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Gross Sales\"},\"Name\":\"_KPI_Measures.Gross Sales\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Gross Sales'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 520,
+          "y": 86,
+          "z": 6,
+          "width": 240,
+          "height": 96,
+          "config": "{\"name\":\"7da249cc7e6845e980c0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":520,\"y\":86,\"z\":6,\"width\":240,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Net Revenue\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Net Revenue\"},\"Name\":\"_KPI_Measures.Net Revenue\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Net Revenue'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 772,
+          "y": 86,
+          "z": 7,
+          "width": 240,
+          "height": 96,
+          "config": "{\"name\":\"6c8f58ec4ffd40028bbe\",\"layouts\":[{\"id\":0,\"position\":{\"x\":772,\"y\":86,\"z\":7,\"width\":240,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Average Selling Price\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Average Selling Price\"},\"Name\":\"_KPI_Measures.Average Selling Price\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Avg Selling Price'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1024,
+          "y": 86,
+          "z": 8,
+          "width": 240,
+          "height": 96,
+          "config": "{\"name\":\"bac858e5fda24355b95f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1024,\"y\":86,\"z\":8,\"width\":240,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Sales Realization %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Sales Realization %\"},\"Name\":\"_KPI_Measures.Sales Realization %\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Sales Realization %'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 196,
+          "z": 9,
+          "width": 420,
+          "height": 240,
+          "config": "{\"name\":\"c6590423253141b58340\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":196,\"z\":9,\"width\":420,\"height\":240}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Dim_Dealer.dealer_name\",\"active\":true}],\"Y\":[{\"queryRef\":\"_KPI_Measures.Net Revenue\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Dealer\",\"Type\":0},{\"Name\":\"v\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"dealer_name\"},\"Name\":\"Dim_Dealer.dealer_name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Net Revenue\"},\"Name\":\"_KPI_Measures.Net Revenue\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Net Revenue by Dealership'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 448,
+          "y": 196,
+          "z": 10,
+          "width": 420,
+          "height": 240,
+          "config": "{\"name\":\"96b7f3bda7a041c8ba67\",\"layouts\":[{\"id\":0,\"position\":{\"x\":448,\"y\":196,\"z\":10,\"width\":420,\"height\":240}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Dim_Dealer.dealer_name\",\"active\":true}],\"Y\":[{\"queryRef\":\"_KPI_Measures.Discount Rate %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Dealer\",\"Type\":0},{\"Name\":\"v\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"dealer_name\"},\"Name\":\"Dim_Dealer.dealer_name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Discount Rate %\"},\"Name\":\"_KPI_Measures.Discount Rate %\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Discount Rate % by Dealership'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 880,
+          "y": 196,
+          "z": 11,
+          "width": 384,
+          "height": 240,
+          "config": "{\"name\":\"d0af303b82d844ca9bef\",\"layouts\":[{\"id\":0,\"position\":{\"x\":880,\"y\":196,\"z\":11,\"width\":384,\"height\":240}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Dim_Date.YearMonth\",\"active\":true}],\"Y\":[{\"queryRef\":\"_KPI_Measures.Net Revenue\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Date\",\"Type\":0},{\"Name\":\"v\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"YearMonth\"},\"Name\":\"Dim_Date.YearMonth\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Net Revenue\"},\"Name\":\"_KPI_Measures.Net Revenue\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Monthly Net Revenue'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 450,
+          "z": 12,
+          "width": 1248,
+          "height": 254,
+          "config": "{\"name\":\"b7d7b8a79b7d48abb296\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":450,\"z\":12,\"width\":1248,\"height\":254}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Fact_Sales.invoice_id\"},{\"queryRef\":\"Dim_Date.full_date\"},{\"queryRef\":\"Dim_Dealer.dealer_name\"},{\"queryRef\":\"Dim_Dealer.region\"},{\"queryRef\":\"Dim_Vehicle.vin\"},{\"queryRef\":\"Dim_Vehicle.model_name\"},{\"queryRef\":\"Fact_Sales.units_sold\"},{\"queryRef\":\"Fact_Sales.gross_amount\"},{\"queryRef\":\"Fact_Sales.discount_amount\"},{\"queryRef\":\"Fact_Sales.net_sales_amount\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Fact_Sales\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"Dim_Date\",\"Type\":0},{\"Name\":\"t2\",\"Entity\":\"Dim_Dealer\",\"Type\":0},{\"Name\":\"t4\",\"Entity\":\"Dim_Vehicle\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"invoice_id\"},\"Name\":\"Fact_Sales.invoice_id\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"full_date\"},\"Name\":\"Dim_Date.full_date\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t2\"}},\"Property\":\"dealer_name\"},\"Name\":\"Dim_Dealer.dealer_name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t2\"}},\"Property\":\"region\"},\"Name\":\"Dim_Dealer.region\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t4\"}},\"Property\":\"vin\"},\"Name\":\"Dim_Vehicle.vin\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t4\"}},\"Property\":\"model_name\"},\"Name\":\"Dim_Vehicle.model_name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"units_sold\"},\"Name\":\"Fact_Sales.units_sold\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"gross_amount\"},\"Name\":\"Fact_Sales.gross_amount\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"discount_amount\"},\"Name\":\"Fact_Sales.discount_amount\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"net_sales_amount\"},\"Name\":\"Fact_Sales.net_sales_amount\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Dealer Sales Invoice Line Detail'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "width": 1280
+    },
+    {
+      "config": "{}",
+      "displayName": "CDC & Lead Time",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720,
+      "name": "ReportSectionCDC",
+      "ordinal": 3,
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 12,
+          "z": 1,
+          "width": 1248,
+          "height": 62,
+          "config": "{\"name\":\"f1808b05eed94f8281c7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":12,\"z\":1,\"width\":1248,\"height\":62}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Incremental CDC Reconciliation & Lead-Time Analytics\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"18pt\",\"color\":\"#0F4C81\"}}]},{\"textRuns\":[{\"value\":\"Production-to-sale cycle lead time and Day 1 / Day 2 / Day 3 source-to-target reconciliation\",\"textStyle\":{\"fontSize\":\"10pt\",\"color\":\"#475569\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 86,
+          "z": 2,
+          "width": 300,
+          "height": 96,
+          "config": "{\"name\":\"8d2e8511f3b24b68b47f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":86,\"z\":2,\"width\":300,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Avg Lead Time (Days)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg Lead Time (Days)\"},\"Name\":\"_KPI_Measures.Avg Lead Time (Days)\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Avg Prod-to-Sale Lead Time (Days)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 328,
+          "y": 86,
+          "z": 3,
+          "width": 300,
+          "height": 96,
+          "config": "{\"name\":\"1763fc2ee71d446080b8\",\"layouts\":[{\"id\":0,\"position\":{\"x\":328,\"y\":86,\"z\":3,\"width\":300,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Sell-Through %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Sell-Through %\"},\"Name\":\"_KPI_Measures.Sell-Through %\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Sell-Through Rate'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 640,
+          "y": 86,
+          "z": 4,
+          "width": 300,
+          "height": 96,
+          "config": "{\"name\":\"2ae9ed27bbd948589771\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":86,\"z\":4,\"width\":300,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Completed Orders\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Completed Orders\"},\"Name\":\"_KPI_Measures.Completed Orders\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Gold Production Rows'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 952,
+          "y": 86,
+          "z": 5,
+          "width": 312,
+          "height": 96,
+          "config": "{\"name\":\"4a13da236dac440eb1d9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":952,\"y\":86,\"z\":5,\"width\":312,\"height\":96}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_KPI_Measures.Total Vehicles Sold\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Vehicles Sold\"},\"Name\":\"_KPI_Measures.Total Vehicles Sold\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Gold Sales Rows'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#475569\"}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 196,
+          "z": 6,
+          "width": 520,
+          "height": 240,
+          "config": "{\"name\":\"d507d0045e6e4bcc882f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":196,\"z\":6,\"width\":520,\"height\":240}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Dim_Vehicle.model_name\",\"active\":true}],\"Y\":[{\"queryRef\":\"_KPI_Measures.Avg Lead Time (Days)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Dim_Vehicle\",\"Type\":0},{\"Name\":\"v\",\"Entity\":\"_KPI_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"model_name\"},\"Name\":\"Dim_Vehicle.model_name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Avg Lead Time (Days)\"},\"Name\":\"_KPI_Measures.Avg Lead Time (Days)\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Avg Production-to-Sale Lead Time (Days) by Model'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 550,
+          "y": 196,
+          "z": 7,
+          "width": 714,
+          "height": 240,
+          "config": "{\"name\":\"a3079ea41fd744b490c1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":550,\"y\":196,\"z\":7,\"width\":714,\"height\":240}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Fact_Sales.invoice_id\"},{\"queryRef\":\"Dim_Vehicle.vin\"},{\"queryRef\":\"Dim_Vehicle.model_name\"},{\"queryRef\":\"Dim_Dealer.dealer_name\"},{\"queryRef\":\"Fact_Sales.Production_to_Sale_Lead_Days\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Fact_Sales\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"Dim_Vehicle\",\"Type\":0},{\"Name\":\"t3\",\"Entity\":\"Dim_Dealer\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"invoice_id\"},\"Name\":\"Fact_Sales.invoice_id\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"vin\"},\"Name\":\"Dim_Vehicle.vin\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"model_name\"},\"Name\":\"Dim_Vehicle.model_name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t3\"}},\"Property\":\"dealer_name\"},\"Name\":\"Dim_Dealer.dealer_name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Production_to_Sale_Lead_Days\"},\"Name\":\"Fact_Sales.Production_to_Sale_Lead_Days\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'VIN Production-to-Sale Lead Time'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 450,
+          "z": 8,
+          "width": 1248,
+          "height": 254,
+          "config": "{\"name\":\"4d27ad51e8b64aeda69c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":450,\"z\":8,\"width\":1248,\"height\":254}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"CDC_Reconciliation.load_day\"},{\"queryRef\":\"CDC_Reconciliation.entity\"},{\"queryRef\":\"CDC_Reconciliation.rows_read\"},{\"queryRef\":\"CDC_Reconciliation.rows_inserted\"},{\"queryRef\":\"CDC_Reconciliation.rows_updated\"},{\"queryRef\":\"CDC_Reconciliation.rows_deleted\"},{\"queryRef\":\"CDC_Reconciliation.rows_quarantined\"},{\"queryRef\":\"CDC_Reconciliation.rows_written\"},{\"queryRef\":\"CDC_Reconciliation.status\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"CDC_Reconciliation\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"load_day\"},\"Name\":\"CDC_Reconciliation.load_day\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"entity\"},\"Name\":\"CDC_Reconciliation.entity\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"rows_read\"},\"Name\":\"CDC_Reconciliation.rows_read\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"rows_inserted\"},\"Name\":\"CDC_Reconciliation.rows_inserted\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"rows_updated\"},\"Name\":\"CDC_Reconciliation.rows_updated\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"rows_deleted\"},\"Name\":\"CDC_Reconciliation.rows_deleted\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"rows_quarantined\"},\"Name\":\"CDC_Reconciliation.rows_quarantined\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"rows_written\"},\"Name\":\"CDC_Reconciliation.rows_written\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"status\"},\"Name\":\"CDC_Reconciliation.status\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Day-over-Day CDC Reconciliation Audit Log'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "width": 1280
+    }
+  ]
+}

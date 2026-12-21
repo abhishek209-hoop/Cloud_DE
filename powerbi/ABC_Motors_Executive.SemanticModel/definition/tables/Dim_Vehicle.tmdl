@@ -1,0 +1,49 @@
+table Dim_Vehicle
+
+	column vehicle_key
+		dataType: int64
+		isKey
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: vehicle_key
+
+	column vin
+		dataType: string
+		summarizeBy: none
+		sourceColumn: vin
+
+	column model_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: model_code
+
+	column model_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: model_name
+
+	column variant
+		dataType: string
+		summarizeBy: none
+		sourceColumn: variant
+
+	column fuel_type
+		dataType: string
+		summarizeBy: none
+		sourceColumn: fuel_type
+
+	column model_year
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: model_year
+
+	partition Dim_Vehicle = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("c:\Users\ABHISHEK\OneDrive\Desktop\AWS_demo\powerbi\data\dimensions\dim_vehicle\Dim_Vehicle.csv"),[Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(PromotedHeaders,{{"vehicle_key", Int64.Type}, {"vin", type text}, {"model_code", type text}, {"model_name", type text}, {"variant", type text}, {"fuel_type", type text}, {"model_year", Int64.Type}})
+				in
+				    Typed

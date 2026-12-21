@@ -1,0 +1,38 @@
+table Dim_Defect
+
+	column defect_key
+		dataType: int64
+		isKey
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: defect_key
+
+	column defect_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: defect_code
+
+	column defect_category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: defect_category
+
+	column severity
+		dataType: string
+		summarizeBy: none
+		sourceColumn: severity
+
+	column defect_description
+		dataType: string
+		summarizeBy: none
+		sourceColumn: defect_description
+
+	partition Dim_Defect = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("c:\Users\ABHISHEK\OneDrive\Desktop\AWS_demo\powerbi\data\dimensions\dim_defect\Dim_Defect.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(PromotedHeaders,{{"defect_key", Int64.Type}, {"defect_code", type text}, {"defect_category", type text}, {"severity", type text}, {"defect_description", type text}})
+				in
+				    Typed

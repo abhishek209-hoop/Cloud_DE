@@ -1,0 +1,43 @@
+table Dim_Dealer
+
+	column dealer_key
+		dataType: int64
+		isKey
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: dealer_key
+
+	column dealer_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: dealer_code
+
+	column dealer_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: dealer_name
+
+	column region
+		dataType: string
+		summarizeBy: none
+		sourceColumn: region
+
+	column city
+		dataType: string
+		summarizeBy: none
+		sourceColumn: city
+
+	column state
+		dataType: string
+		summarizeBy: none
+		sourceColumn: state
+
+	partition Dim_Dealer = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("c:\Users\ABHISHEK\OneDrive\Desktop\AWS_demo\powerbi\data\dimensions\dim_dealer\Dim_Dealer.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(PromotedHeaders,{{"dealer_key", Int64.Type}, {"dealer_code", type text}, {"dealer_name", type text}, {"region", type text}, {"city", type text}, {"state", type text}})
+				in
+				    Typed

@@ -1,0 +1,73 @@
+table Fact_Sales
+
+	column date_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column vehicle_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: vehicle_key
+
+	column dealer_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: dealer_key
+
+	column invoice_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: invoice_id
+
+	column line_no
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: line_no
+
+	column units_sold
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: units_sold
+
+	column gross_amount
+		dataType: double
+		formatString: "₹"#,0
+		summarizeBy: sum
+		sourceColumn: gross_amount
+
+	column discount_amount
+		dataType: double
+		formatString: "₹"#,0
+		summarizeBy: sum
+		sourceColumn: discount_amount
+
+	column net_sales_amount
+		dataType: double
+		formatString: "₹"#,0
+		summarizeBy: sum
+		sourceColumn: net_sales_amount
+
+	column Production_to_Sale_Lead_Days =
+			VAR SaleDate = LOOKUPVALUE(Dim_Date[full_date], Dim_Date[date_key], Fact_Sales[date_key])
+			VAR ProdDateKey = CALCULATE(MIN(Fact_Production[date_key]), FILTER(Fact_Production, Fact_Production[vehicle_key] = Fact_Sales[vehicle_key]))
+			VAR ProdDate = LOOKUPVALUE(Dim_Date[full_date], Dim_Date[date_key], ProdDateKey)
+			RETURN IF(NOT ISBLANK(SaleDate) && NOT ISBLANK(ProdDate), DATEDIFF(ProdDate, SaleDate, DAY), BLANK())
+		dataType: int64
+		formatString: #,0
+		summarizeBy: average
+
+	partition Fact_Sales = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("c:\Users\ABHISHEK\OneDrive\Desktop\AWS_demo\powerbi\data\facts\fact_sales\Fact_Sales.csv"),[Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(PromotedHeaders,{{"date_key", Int64.Type}, {"vehicle_key", Int64.Type}, {"dealer_key", Int64.Type}, {"invoice_id", type text}, {"line_no", Int64.Type}, {"units_sold", Int64.Type}, {"gross_amount", type number}, {"discount_amount", type number}, {"net_sales_amount", type number}})
+				in
+				    Typed

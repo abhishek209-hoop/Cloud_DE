@@ -1,0 +1,27 @@
+relationship Fact_Production_Dim_Date
+	fromColumn: Fact_Production.date_key
+	toColumn: Dim_Date.date_key
+
+relationship Fact_Production_Dim_Vehicle
+	fromColumn: Fact_Production.vehicle_key
+	toColumn: Dim_Vehicle.vehicle_key
+
+relationship Fact_Production_Dim_Plant
+	fromColumn: Fact_Production.plant_key
+	toColumn: Dim_Plant.plant_key
+
+relationship Fact_Production_Dim_Defect
+	fromColumn: Fact_Production.defect_key
+	toColumn: Dim_Defect.defect_key
+
+relationship Fact_Sales_Dim_Date
+	fromColumn: Fact_Sales.date_key
+	toColumn: Dim_Date.date_key
+
+relationship Fact_Sales_Dim_Vehicle
+	fromColumn: Fact_Sales.vehicle_key
+	toColumn: Dim_Vehicle.vehicle_key
+
+relationship Fact_Sales_Dim_Dealer
+	fromColumn: Fact_Sales.dealer_key
+	toColumn: Dim_Dealer.dealer_key

@@ -1,0 +1,62 @@
+table _KPI_Measures
+
+	measure 'Production Volume' = SUM(Fact_Production[units_produced])
+		formatString: #,0
+
+	measure 'Completed Orders' = COUNTROWS(Fact_Production)
+		formatString: #,0
+
+	measure 'Total Actual Hours' = SUM(Fact_Production[actual_hours])
+		formatString: #,0.0
+
+	measure 'Avg Manufacturing Hours' =
+			VAR UnitsNonZero = CALCULATE(SUM(Fact_Production[units_produced]), Fact_Production[units_produced] > 0)
+			VAR HoursNonZero = CALCULATE(SUM(Fact_Production[actual_hours]), Fact_Production[units_produced] > 0)
+			RETURN DIVIDE(HoursNonZero, UnitsNonZero)
+		formatString: 0.00
+
+	measure 'First-Pass Yield %' = DIVIDE(SUM(Fact_Production[first_pass_flag]), COUNTROWS(Fact_Production))
+		formatString: 0.00%
+
+	measure 'Total Defects' = SUM(Fact_Production[defect_count])
+		formatString: #,0
+
+	measure 'Defects per 100 Vehicles' = 100 * DIVIDE(SUM(Fact_Production[defect_count]), SUM(Fact_Production[units_produced]))
+		formatString: 0.00
+
+	measure 'Rework Hours per Vehicle' = DIVIDE(SUM(Fact_Production[rework_hours]), SUM(Fact_Production[units_produced]))
+		formatString: 0.00
+
+	measure 'Total Vehicles Sold' = SUM(Fact_Sales[units_sold])
+		formatString: #,0
+
+	measure 'Gross Sales' = SUM(Fact_Sales[gross_amount])
+		formatString: "₹"#,0
+
+	measure 'Total Discount' = SUM(Fact_Sales[discount_amount])
+		formatString: "₹"#,0
+
+	measure 'Net Revenue' = SUM(Fact_Sales[net_sales_amount])
+		formatString: "₹"#,0
+
+	measure 'Average Selling Price' =
+			VAR PosUnits = CALCULATE(SUM(Fact_Sales[units_sold]), Fact_Sales[units_sold] > 0)
+			VAR PosRev = CALCULATE(SUM(Fact_Sales[net_sales_amount]), Fact_Sales[units_sold] > 0)
+			RETURN DIVIDE(PosRev, PosUnits)
+		formatString: "₹"#,0
+
+	measure 'Discount Rate %' = DIVIDE(SUM(Fact_Sales[discount_amount]), SUM(Fact_Sales[gross_amount]))
+		formatString: 0.00%
+
+	measure 'Sales Realization %' = DIVIDE(SUM(Fact_Sales[net_sales_amount]), SUM(Fact_Sales[gross_amount]))
+		formatString: 0.00%
+
+	measure 'Avg Lead Time (Days)' = AVERAGE(Fact_Sales[Production_to_Sale_Lead_Days])
+		formatString: 0.00
+
+	measure 'Sell-Through %' = DIVIDE([Total Vehicles Sold], [Production Volume])
+		formatString: 0.0%
+
+	partition _KPI_Measures = calculated
+		mode: import
+		source = ROW("MeasureHolder", 1)

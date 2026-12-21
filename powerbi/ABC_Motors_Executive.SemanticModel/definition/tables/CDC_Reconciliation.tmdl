@@ -1,0 +1,72 @@
+table CDC_Reconciliation
+
+	column run_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: run_id
+
+	column load_day
+		dataType: string
+		summarizeBy: none
+		sourceColumn: load_day
+
+	column entity
+		dataType: string
+		summarizeBy: none
+		sourceColumn: entity
+
+	column rows_read
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: rows_read
+
+	column rows_inserted
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: rows_inserted
+
+	column rows_updated
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: rows_updated
+
+	column rows_deleted
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: rows_deleted
+
+	column rows_quarantined
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: rows_quarantined
+
+	column rows_written
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: rows_written
+
+	column status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status
+
+	column timestamp_utc
+		dataType: string
+		summarizeBy: none
+		sourceColumn: timestamp_utc
+
+	partition CDC_Reconciliation = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("c:\Users\ABHISHEK\OneDrive\Desktop\AWS_demo\powerbi\data\cdc_reconciliation.csv"),[Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(PromotedHeaders,{{"run_id", type text}, {"load_day", type text}, {"entity", type text}, {"rows_read", Int64.Type}, {"rows_inserted", Int64.Type}, {"rows_updated", Int64.Type}, {"rows_deleted", Int64.Type}, {"rows_quarantined", Int64.Type}, {"rows_written", Int64.Type}, {"status", type text}, {"timestamp_utc", type text}})
+				in
+				    Typed
